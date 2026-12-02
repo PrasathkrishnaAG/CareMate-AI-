@@ -1,0 +1,66 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments
+venv/
+.venv/
+backend/venv/
+
+# Node dependencies
+node_modules/
+frontend/node_modules/
+
+# Build files
+dist/
+build/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Temporary files
+*.log
+*.tmp
+
+# IDE
+.vscode/
+
+# Private healthcare database
+/backend/caremate.db
+/backend/caremate.db-wal
+/backend/caremate.db-shm
+/backend/*.sqlite
+/backend/*.sqlite3
+
+# Private healthcare database
+/backend/caremate.db
+/backend/caremate.db-wal
+/backend/caremate.db-shm
+/backend/*.sqlite
+/backend/*.sqlite3
+
+# Private patient data and uploaded medical images
+/backend/uploads/
+/backend/caremate.db
+/backend/caremate.db-wal
+/backend/caremate.db-shm
+
+# Local database files
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+
+# Environment secrets
+.env
+.env.*
+!.env.example

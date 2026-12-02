@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-size: 16px;
+}
+
+/* Senior Accessibility Touch Targets */
+button, select, input {
+  min-height: 48px;
+  touch-action: manipulation;
+}
+
+/* Clear High Contrast Focus Rings */
+:focus-visible {
+  outline: 3px solid #2563eb;
+  outline-offset: 2px;
+}
+
+/* Reusable input field style */
+.input-field {
+  @apply w-full px-3 py-2.5 rounded-xl border-2 border-slate-200 focus:border-emerald-500 focus:outline-none text-sm text-slate-800 transition-colors bg-white;
+}

@@ -1,0 +1,18 @@
+{
+  "model_path": "/Users/prasathkrishna/Documents/Capstone Fall sem/backend/dataset/wound_model.keras",
+  "img_size": [
+    128,
+    128
+  ],
+  "classes": [
+    "Normal(Healthy skin)",
+    "Abnormal(Ulcer)"
+  ],
+  "threshold": 0.5,
+  "val_accuracy": 0.0,
+  "val_auc": 0.0,
+  "val_precision": 0.0,
+  "val_recall": 0.0,
+  "trained_on": "DFU Patches dataset \u2014 Abnormal(Ulcer)=512, Normal(Healthy skin)=543",
+  "architecture": "MobileNetV2 (Transfer Learning, ImageNet weights) + custom classification head"
+}

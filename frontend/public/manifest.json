@@ -1,0 +1,22 @@
+{
+  "short_name": "CareMate AI",
+  "name": "CareMate AI - Elderly Diabetes Assistant",
+  "description": "Adaptive medication adherence and preventive care assistant for elderly diabetes patients",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "/icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#0f172a",
+  "theme_color": "#16a34a",
+  "display": "standalone",
+  "orientation": "portrait"
+}

@@ -1,0 +1,47 @@
+[
+  {
+    "referenceId": "DFU_REF_001",
+    "category": "Pre-Ulcerative Erythema (Grade 0)",
+    "description": "Localized persistent erythema/redness under metatarsal head without epidermal skin breakdown.",
+    "clinicalNotes": "Often caused by focal friction or pressure from ill-fitting footwear. High risk of developing into an open ulcer if offloading is not applied promptly.",
+    "urgencyLevel": "Moderate",
+    "recommendedActions": "Apply moisturizing emollient, inspect footwear, avoid bare-foot walking, schedule podiatric review if redness persists over 48h.",
+    "colorProfile": [0.65, 0.35, 0.30]
+  },
+  {
+    "referenceId": "DFU_REF_002",
+    "category": "Superficial Diabetic Ulcer (Grade 1)",
+    "description": "Shallow epidermal and partial dermal skin break with granulation tissue and minimal peri-wound maceration.",
+    "clinicalNotes": "Early stage neurotrophic or vascular ulcer. Clean margins without tendon or bone exposure.",
+    "urgencyLevel": "High",
+    "recommendedActions": "Cleanse gently with sterile saline, apply non-adherent dressing, avoid pressure on affected area, consult doctor within 24-48 hours.",
+    "colorProfile": [0.55, 0.28, 0.25]
+  },
+  {
+    "referenceId": "DFU_REF_003",
+    "category": "Deep Neuropathic Ulcer (Grade 2)",
+    "description": "Deep full-thickness tissue ulceration extending to ligament, tendon, or joint capsule without extensive osteomyelitis.",
+    "clinicalNotes": "Requires professional debridement, infection assessment, and customized pressure-relieving cast/orthotics.",
+    "urgencyLevel": "High",
+    "recommendedActions": "Immediate clinical evaluation required. Keep clean and dry, cover with sterile gauze, do not self-treat.",
+    "colorProfile": [0.48, 0.22, 0.20]
+  },
+  {
+    "referenceId": "DFU_REF_004",
+    "category": "Callus Breakdown with Marginal Redness",
+    "description": "Thickened hyperkeratotic plaque with subcutaneous hematoma or incipient fissure formation.",
+    "clinicalNotes": "Commonly precedes diabetic foot ulceration in elderly patients with peripheral sensory neuropathy.",
+    "urgencyLevel": "Moderate",
+    "recommendedActions": "Do not peel or cut callus at home. Use gentle urea cream and consult podiatrist for safe reduction.",
+    "colorProfile": [0.60, 0.45, 0.32]
+  },
+  {
+    "referenceId": "DFU_REF_005",
+    "category": "Intact Healthy Plantar Skin",
+    "description": "Normal pink skin tone, smooth texture, intact barrier function, no visible fissures, edema, or inflammation.",
+    "clinicalNotes": "Regular hydration and daily self-inspection recommended to maintain skin integrity.",
+    "urgencyLevel": "Low",
+    "recommendedActions": "Maintain daily lukewarm water wash, dry thoroughly between toes, apply moisturizer, continue daily mirror checks.",
+    "colorProfile": [0.72, 0.58, 0.50]
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "model_architecture": "RobustDeepCNN (Color-Constancy & Skin-Tone Invariant)",
+  "dataset_name": "DFU Diabetic Foot Ulcer Benchmark (Patches)",
+  "train_samples": 1036,
+  "test_samples": 259,
+  "classes": [
+    "Normal (Healthy skin)",
+    "Abnormal (Diabetic Ulcer)"
+  ],
+  "test_accuracy_percent": 96.14,
+  "precision_percent": 93.4,
+  "recall_percent": 97.06,
+  "f1_score_percent": 95.19,
+  "trained_at": "2026-10-05 18:25:20"
+}
